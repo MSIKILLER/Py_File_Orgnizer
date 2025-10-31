@@ -30,7 +30,7 @@ python -m pip install -r "file:\\Path\requirements.txt"
 2. Run the app:
 
 ```powershell
-python -u "e:\New folder (3)\main.py"
+python -u "file:\\Path\main.py"
 ```
 
 3. For long runs, capture output to a log and follow live:
