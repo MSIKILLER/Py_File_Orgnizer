@@ -24,7 +24,7 @@ A PyQt6-based GUI application for finding and removing duplicate files, with spe
 1. Install dependencies:
 
 ```powershell
-python -m pip install -r "e:\New folder (3)\requirements.txt"
+python -m pip install -r "file:\\Path\requirements.txt"
 ```
 
 2. Run the app:
@@ -36,8 +36,8 @@ python -u "e:\New folder (3)\main.py"
 3. For long runs, capture output to a log and follow live:
 
 ```powershell
-python -u "e:\New folder (3)\main.py" *> "e:\New folder (3)\run.log"
-Get-Content "e:\New folder (3)\run.log" -Wait -Tail 200
+python -u "file:\\Path" *> "file:\\Path\run.log"
+Get-Content "file:\\Path\run.log" -Wait -Tail 200
 ```
 
 ## 📋 Usage Guide
